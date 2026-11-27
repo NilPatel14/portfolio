@@ -53,7 +53,7 @@ Needs Node.js 22.12 or newer.
 Live at **https://nil-patel.pages.dev** (Cloudflare Pages project `nil-patel`, on the
 pnil7877@gmail.com Cloudflare account).
 
-Code: https://github.com/NilPatel12/portfolio
+Code: https://github.com/NilPatel14/portfolio
 
 **Every push to `main` deploys automatically.** The GitHub Actions workflow in
 `.github/workflows/deploy.yml` builds the site and uploads it to Cloudflare Pages. It
