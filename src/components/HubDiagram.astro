@@ -1,5 +1,5 @@
 ---
-import { stack, groups } from "../data/profile";
+import { stack, groups, hub } from "../data/profile";
 
 const W = 600;
 const H = 540;
@@ -31,7 +31,7 @@ const grouped = Object.entries(groups).map(([key, label]) => ({
 }));
 ---
 
-<figure class="hub" aria-label={`Full stack: ${grouped.map((g) => `${g.label} (${g.items.join(", ")})`).join("; ")}`}>
+<figure class="hub" aria-label={`${hub.title}: ${grouped.map((g) => `${g.label} (${g.items.join(", ")})`).join("; ")}`}>
   <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-hidden="true">
     <defs>
       <radialGradient id="hubGlow" cx="50%" cy="50%" r="50%">
@@ -77,8 +77,8 @@ const grouped = Object.entries(groups).map(([key, label]) => ({
       <circle cx={cx} cy={cy} r={centerR + 14} class="dash"></circle>
     </g>
     <circle cx={cx} cy={cy} r={centerR} class="core"></circle>
-    <text x={cx} y={cy - 2} class="core-title" text-anchor="middle">Full stack</text>
-    <text x={cx} y={cy + 19} class="core-sub" text-anchor="middle">end to end</text>
+    <text x={cx} y={cy - 2} class="core-title" text-anchor="middle">{hub.title}</text>
+    <text x={cx} y={cy + 19} class="core-sub" text-anchor="middle">{hub.subtitle}</text>
 
     {
       nodes.map((n) => (
@@ -103,9 +103,9 @@ const grouped = Object.entries(groups).map(([key, label]) => ({
 
   <div class="hub-m" aria-hidden="true">
     <div class="hm-core">
-      <strong>Full stack</strong>
-      <span>Python</span>
-      <em>end to end</em>
+      <strong>{hub.title}</strong>
+      <span>{hub.tagline}</span>
+      <em>{hub.subtitle}</em>
     </div>
     <div class="hm-links">
       {
@@ -150,16 +150,13 @@ const grouped = Object.entries(groups).map(([key, label]) => ({
     stroke-width: 1.4;
     opacity: 0.45;
   }
-  .frontend {
+  .channels {
     --c: var(--frontend);
   }
-  .backend {
+  .ai {
     --c: var(--backend);
   }
-  .data {
-    --c: var(--data);
-  }
-  .erp {
+  .tools {
     --c: var(--erp);
   }
   .link {

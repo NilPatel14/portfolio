@@ -1,242 +1,295 @@
-// All the text on the site lives here. Edit this file to update the portfolio.
+// All the text on the site lives here. Edit this file to update the website.
 
 export const profile = {
   name: "Nil Patel",
-  role: "Python Full Stack Developer",
-  secondaryRole: "Frappe / ERPNext Developer",
+  role: "AI Automation & Web Apps",
   location: "Ahmedabad, Gujarat, India",
   email: "pnil7877@gmail.com",
   // Phone is left off the public site on purpose. Add it here to show it in Contact.
   phone: "",
+  // WhatsApp number with country code, digits only (e.g. "919876543210"). When set, a
+  // "Chat on WhatsApp" button appears in the hero and in Contact.
+  whatsapp: "",
+  whatsappMessage: "Hi Nil, I saw your website and want to automate something in my business.",
   linkedin: "https://linkedin.com/in/nil-patel",
   // Contact form: get a free access key at https://web3forms.com (enter your email
   // and the key is emailed to you), then paste it here. Messages then arrive in your
   // inbox. While this is empty, the form opens the visitor's email app instead, with
   // their message already filled in.
   formAccessKey: "8b323018-ec7f-498f-aaf5-9b7a3a3eeaf5",
-  formTopics: ["Job opportunity", "Freelance project", "ERPNext help", "Something else"],
+  formTopics: ["WhatsApp / AI assistant", "Bookings & reminders", "Leads & CRM", "Social media content", "Web app or website", "Not sure yet"],
   // Set this to your live address (e.g. "https://nilpatel.dev") so link previews
   // on LinkedIn and WhatsApp show the preview image.
   siteUrl: "https://nil-patel.pages.dev",
   // The hero headline. The `headlineEm` part is shown in the accent colour.
-  headline: "I build web apps",
-  headlineEm: "end to end.",
+  headline: "Your business, running on",
+  headlineEm: "autopilot.",
   intro:
-    "Python full stack developer working with Frappe, Django, React.js and Astro.js. I design the data model, write the APIs, build the interface and ship it, from ERP systems and integrations to fast websites.",
+    "I build AI assistants, WhatsApp automations and custom web apps for growing businesses. Enquiries get answered in seconds, bookings and reminders go out on their own, and your team stops copying data between apps.",
   stats: [
-    { value: "2+", label: "years of full stack work" },
-    { value: "12", label: "projects built" },
-    { value: "11", label: "third-party integrations" },
+    { value: "24×7", label: "replies to your customers" },
+    { value: "11", label: "business tools I've connected" },
+    { value: "2+", label: "years building for real businesses" },
   ],
 };
 
-export const about = {
-  paragraphs: [
-    "I'm a Python full stack developer at Sanskar Technolab in Ahmedabad. For the last two years I've built web apps end to end on Frappe, Django, React.js and Astro.js for manufacturing, healthcare and community clients.",
-    "A lot of my recent work connects business systems to the outside world: lead sources, cloud calling, e-commerce and couriers. I like software that keeps working at 3 a.m. It catches up after downtime, never books the same parcel twice, and tells someone when it fails.",
-  ],
-  services: [
-    {
-      icon: "layout",
-      title: "Frontend",
-      text: "Responsive interfaces in React.js, Astro.js and Vue.js with Tailwind CSS: live dashboards, portals and fast websites.",
-    },
-    {
-      icon: "apps",
-      title: "Backend & APIs",
-      text: "Python with Frappe and Django: data models, REST APIs, workflows and background jobs on MariaDB, MySQL or PostgreSQL.",
-    },
-    {
-      icon: "plug",
-      title: "ERP & integrations",
-      text: "Custom ERPNext modules, plus integrations with CRM, calling, e-commerce, payment and courier services that retry, respect rate limits and log errors.",
-    },
-  ],
+// The centre of the hero diagram.
+export const hub = {
+  title: "Autopilot",
+  subtitle: "runs 24 × 7",
+  tagline: "AI + automation",
 };
 
-// The ring around "Full stack" in the hero diagram. The order is chosen so that
+// The ring around the centre of the hero diagram. The order is chosen so that
 // long names sit on the diagonals, where there is room for them.
 export const stack = [
-  { name: "React.js", group: "frontend" },
-  { name: "Tailwind CSS", group: "frontend" },
-  { name: "Astro.js", group: "frontend" },
-  { name: "Frappe", group: "backend" },
-  { name: "Python", group: "backend" },
-  { name: "Django", group: "backend" },
-  { name: "MariaDB", group: "data" },
-  { name: "PostgreSQL", group: "data" },
-  { name: "ERPNext", group: "erp" },
-  { name: "India Post", group: "erp" },
-  { name: "IndiaMART", group: "erp" },
-  { name: "Shopify", group: "erp" },
+  { name: "WhatsApp", group: "channels" },
+  { name: "AI replies", group: "ai" },
+  { name: "Website", group: "channels" },
+  { name: "Shopify", group: "tools" },
+  { name: "Google Sheets", group: "tools" },
+  { name: "Reports", group: "ai" },
+  { name: "Payments", group: "tools" },
+  { name: "Instagram", group: "channels" },
+  { name: "IndiaMART", group: "channels" },
+  { name: "Email", group: "channels" },
+  { name: "Reminders", group: "ai" },
+  { name: "CRM", group: "tools" },
 ] as const;
 
 export const groups = {
-  frontend: "Frontend",
-  backend: "Backend",
-  data: "Databases",
-  erp: "ERP & integrations",
+  channels: "Where customers reach you",
+  ai: "What the AI handles",
+  tools: "Tools it keeps updated",
 } as const;
+
+// "Sound familiar?" Everyday problems the services solve.
+export const problems = [
+  {
+    icon: "clock",
+    title: "Enquiries wait hours for a reply",
+    text: "By the time someone answers, the customer has already messaged your competitor.",
+  },
+  {
+    icon: "copy",
+    title: "Staff copy the same data again and again",
+    text: "From WhatsApp to Excel to your billing software, by hand, with mistakes.",
+  },
+  {
+    icon: "bell",
+    title: "Customers forget appointments and payments",
+    text: "No-shows and late payments, because nobody had time to send a reminder.",
+  },
+  {
+    icon: "video",
+    title: "No time to post on social media",
+    text: "You know reels and posts bring customers, but they never get made.",
+  },
+];
+
+export const services = [
+  {
+    icon: "chat",
+    title: "AI WhatsApp assistant",
+    text: "An assistant that answers customer questions on WhatsApp in seconds, day and night, in English, Hindi or Gujarati, and hands over to your team when needed.",
+    points: ["Answers prices, timings and FAQs", "Collects name, need and budget", "Sends hot leads to your phone"],
+    goodFor: "Clinics, coaching classes, real estate, retail",
+  },
+  {
+    icon: "calendar",
+    title: "Bookings, reminders & payments",
+    text: "Customers book a slot themselves, get automatic reminders, and pay through a UPI or card link. Fewer no-shows, faster payments.",
+    points: ["Online booking calendar", "WhatsApp and email reminders", "Payment links and receipts"],
+    goodFor: "Salons, gyms, doctors, tutors, consultants",
+  },
+  {
+    icon: "users",
+    title: "Lead capture & CRM",
+    text: "Every enquiry from IndiaMART, Facebook and Instagram ads, your website and calls lands in one list, goes to the right salesperson, and gets followed up.",
+    points: ["All lead sources in one place", "Auto-assign and follow-up reminders", "Dashboard of who converted"],
+    goodFor: "Manufacturers, traders, B2B and sales teams",
+  },
+  {
+    icon: "video",
+    title: "Social media content engine",
+    text: "Send your product photos and offers. The system writes captions and scripts, makes short reels and posters, and schedules them for you to approve.",
+    points: ["Reels, posts and captions every week", "Your brand colours and logo", "You approve before anything goes live"],
+    goodFor: "Shops, restaurants, D2C brands, local services",
+  },
+  {
+    icon: "file",
+    title: "Documents & data entry",
+    text: "Invoices, bills, resumes and PDFs read automatically and turned into clean Excel or Google Sheets rows, so nobody types them by hand.",
+    points: ["Reads PDFs and photos of bills", "Fills Excel, Sheets or your software", "Daily summary reports by email"],
+    goodFor: "CA firms, accountants, HR and back offices",
+  },
+  {
+    icon: "layout",
+    title: "Websites & custom web apps",
+    text: "Fast websites that bring enquiries, and custom apps built around how your business actually works: portals, dashboards, ERP add-ons.",
+    points: ["Mobile-friendly and fast", "Admin panel you can use yourself", "Connected to your other tools"],
+    goodFor: "Any business that has outgrown Excel",
+  },
+];
+
+export const steps = [
+  {
+    title: "Free 30-minute call",
+    text: "Tell me what eats your team's time. I'll suggest what's worth automating, and what isn't.",
+  },
+  {
+    title: "Fixed quote in 48 hours",
+    text: "A clear plan with the price and timeline in writing. No hourly surprises.",
+  },
+  {
+    title: "Build & test together",
+    text: "Most projects go live in 1–3 weeks. You see progress and try it before launch.",
+  },
+  {
+    title: "Launch & support",
+    text: "I set it up, train your team, and stay on call. Monthly care plans keep it running.",
+  },
+];
+
+export const industries = [
+  "Clinics & doctors",
+  "Coaching classes",
+  "Salons & gyms",
+  "Real estate",
+  "Manufacturers",
+  "D2C & Shopify stores",
+  "CA & accounting firms",
+  "Event planners",
+  "Restaurants & cafés",
+  "Retail shops",
+];
 
 export const featured = [
   {
-    id: "logistics-hub",
-    eyebrow: "Custom Frappe app · Dairy-tech manufacturer",
-    title: "Multi-Carrier Logistics Hub",
+    id: "lead-automation",
+    eyebrow: "Manufacturer · Sales team",
+    title: "Every enquiry captured and followed up",
     summary:
-      "A shipping app for ERPNext. Staff compare live prices from every courier on a Delivery Note and book one in a click, which gets an AWB, a printable label and a pickup.",
-    flow: ["Delivery Note", "Live rates", "Book", "AWB & label", "Tracking", "Delivered · NDR · RTO"],
+      "Enquiries from IndiaMART, Facebook, Instagram and phone calls used to be scattered across inboxes. Now they land in one place automatically and go straight to the right salesperson.",
+    outcome: "No enquiry slips through, even after the system was offline",
+    flow: [],
     highlights: [
-      "One adapter per courier: India Post, Delhivery, Blue Dart and Shiprocket. A new carrier needs only an adapter class and a provider record.",
-      "Automatic carrier choice (cheapest, fastest, best value) and zone-based rate cards with fuel surcharge and GST.",
-      "Bookings run as idempotent background jobs, so double clicks and retries never create a second AWB.",
-      "Tracking through scheduled polling and carrier webhooks, customer emails and a public tracking page.",
-      "Handles NDR re-attempts, RTO returns, COD remittance, shipping-cost journal entries, bulk shipping and pickup manifests.",
+      "IndiaMART enquiries sync every 10 minutes and catch up without gaps after downtime.",
+      "Repeat buyers are recognised, and leads are shared fairly across the sales team.",
+      "Cloud calling: leads go to telecallers, and call recordings and results come back on their own.",
+      "A dashboard shows enquiry trends, missed calls, and who is converting.",
     ],
-    tags: ["Python", "Frappe", "ERPNext", "JavaScript", "REST APIs", "Webhooks"],
+    tags: ["IndiaMART", "Meta ads", "Cloud calling", "CRM"],
+    badge: "Live in production",
+  },
+  {
+    id: "shipping",
+    eyebrow: "Manufacturer & D2C store · Dispatch team",
+    title: "One-click shipping across four couriers",
+    summary:
+      "Staff used to check each courier's website for prices and book parcels one by one. Now they compare live prices and book with one click, with the label and pickup sorted automatically.",
+    outcome: "Booking a parcel went from many manual steps to one click",
+    flow: ["Order", "Live prices", "Book", "Label printed", "Tracking", "Delivered"],
+    highlights: [
+      "India Post, Delhivery, Blue Dart and Shiprocket in one screen.",
+      "Picks the cheapest, fastest or best-value courier automatically.",
+      "Customers get tracking emails and a public tracking page.",
+      "Handles failed deliveries, returns and cash-on-delivery money.",
+    ],
+    tags: ["Couriers", "Shopify", "Tracking", "ERP"],
     badge: "",
   },
   {
-    id: "crm-integrations",
-    eyebrow: "CRM integrations · Dairy-tech manufacturer",
-    title: "Lead & Calling Integrations",
+    id: "whatsapp-dashboard",
+    eyebrow: "Business teams",
+    title: "WhatsApp conversations in one dashboard",
     summary:
-      "IndiaMART, Meta Business and Runo connected to the ERPNext CRM, so every enquiry lands in one pipeline, goes to the right person and gets called.",
+      "A live view of every WhatsApp conversation, call and message across the team, connected to the company's customer records.",
+    outcome: "Managers see every customer conversation in one place",
     flow: [],
     highlights: [
-      "IndiaMART enquiries (calls, buy leads, direct and WhatsApp) sync every 10 minutes, resume without gaps after downtime and stay within API limits.",
-      "Repeat-buyer detection, round-robin owners for domestic and international buyers, and call routing by receiving number.",
-      "Enquiry dashboard with trend, outcome, owner performance, conversion rate and missed calls.",
-      "Runo cloud calling: enquiries are allocated to telecallers, and call logs, recordings and results flow back through webhooks.",
+      "Live WhatsApp messages and calls in a single screen.",
+      "Linked to customer and lead records automatically.",
+      "Built so the team can reply and follow up from one place.",
     ],
-    tags: ["Python", "Frappe", "ERPNext", "REST APIs", "Webhooks", "Dashboards"],
-    badge: "IndiaMART sync live in production",
-  },
-  {
-    id: "shopify",
-    eyebrow: "E-commerce · D2C brand",
-    title: "Shopify D2C Integration",
-    summary:
-      "Shopify orders, customers and products synced into Sales Orders, Delivery Notes and invoices, and connected to courier booking.",
-    flow: [],
-    highlights: [
-      "Fixed real order-sync edge cases: tax-inclusive pricing, cancellations from webhooks, very long addresses and customers reused across buyers.",
-      "D2C and COD shipping rules for the Logistics Hub, with AWBs pushed back to Shopify as fulfillments.",
-      "Dispatch report that prepares Shopify orders for India Post bulk booking.",
-    ],
-    tags: ["Python", "Frappe", "Shopify API", "Webhooks"],
+    tags: ["WhatsApp", "Dashboard", "CRM"],
     badge: "",
   },
 ];
-
-export const filters = [
-  { id: "all", label: "All" },
-  { id: "erpnext", label: "Frappe / ERPNext" },
-  { id: "integration", label: "Integrations" },
-  { id: "frontend", label: "Frontend" },
-  { id: "django", label: "Django" },
-] as const;
 
 export const projects = [
   {
-    title: "ERPNext Vendor Management & Procurement",
-    kind: "Dairy-tech manufacturer",
-    text: "Vendor onboarding, evaluation and lifecycle on ERPNext, plus automated purchase workflows, approval hierarchies and purchase order generation.",
-    tags: ["Frappe", "ERPNext", "Python", "Jinja"],
-    filters: ["erpnext"],
+    title: "Online payments",
+    kind: "Web app",
+    text: "Cards, net banking and UPI payments that update orders and receipts automatically.",
   },
   {
-    title: "Healthcare CRM: Smart Flo Telephony",
+    title: "Purchase approvals",
+    kind: "Manufacturer",
+    text: "Vendor onboarding and purchase orders with automatic approval steps instead of paper and email chains.",
+  },
+  {
+    title: "Healthcare calling CRM",
     kind: "Healthcare company",
-    text: "Tata Tele Smart Flo calling inside the ERPNext CRM, with a React.js dashboard to accept, hang up and monitor live calls, and follow-ups linked to patient leads.",
-    tags: ["React.js", "Frappe", "ERPNext", "REST APIs"],
-    filters: ["erpnext", "integration", "frontend"],
+    text: "Patient leads with built-in calling: answer, track and follow up on calls from one dashboard.",
   },
   {
-    title: "Real-Time WhatsApp Dashboard",
-    kind: "Business teams",
-    text: "A React.js view of live WhatsApp conversations, calls and messages, built on Gallabox and ERPNext APIs in a single interface.",
-    tags: ["React.js", "Tailwind CSS", "Gallabox", "ERPNext"],
-    filters: ["integration", "frontend"],
-  },
-  {
-    title: "CCAvenue Payment Gateway",
-    kind: "Frappe web app",
-    text: "Cards, net banking and UPI with request encryption, response decryption, callbacks and status checks that update orders and payments automatically.",
-    tags: ["Python", "Frappe", "JavaScript"],
-    filters: ["erpnext", "integration"],
-  },
-  {
-    title: "WordPress to Frappe + Astro.js",
-    kind: "Website migration",
-    text: "Moved a complex WordPress site to clean Frappe DocTypes and rebuilt the frontend in Astro.js for much faster loads and better Lighthouse scores.",
-    tags: ["Astro.js", "TypeScript", "Tailwind CSS", "Frappe"],
-    filters: ["erpnext", "frontend"],
-  },
-  {
-    title: "Astro.js + Frappe Web Apps",
-    kind: "Multiple clients",
-    text: "Production web apps pairing Astro.js rendering with Frappe REST APIs for content, forms and data, without a traditional CMS.",
-    tags: ["Astro.js", "JavaScript", "Frappe"],
-    filters: ["erpnext", "frontend"],
-  },
-  {
-    title: "Community Membership Platform",
+    title: "Membership platform",
     kind: "Community organisation",
-    text: "Member registration, profiles, renewals and role-based admin access, built on custom Frappe DocTypes and workflows.",
-    tags: ["Frappe", "Python", "JavaScript"],
-    filters: ["erpnext"],
+    text: "Member sign-ups, profiles and renewals handled online, with admin access by role.",
   },
   {
-    title: "Student Management System",
-    kind: "Freelance",
-    text: "Student and teacher records, timetables and teacher scheduling across classes and divisions.",
-    tags: ["Django", "AJAX", "Bootstrap", "SQLite"],
-    filters: ["django"],
+    title: "Website rebuild",
+    kind: "Website migration",
+    text: "A slow WordPress site moved to a modern setup that loads much faster and is easier to manage.",
   },
   {
-    title: "Harmoni: Event Staffing",
-    kind: "Academic",
-    text: "A platform where event companies post events and hire professional and on-demand staff, with role-based listings and search.",
-    tags: ["Django", "JavaScript", "SQLite"],
-    filters: ["django"],
+    title: "School management",
+    kind: "Education",
+    text: "Student and teacher records, timetables and class schedules in one simple app.",
   },
 ];
 
-export const experience = [
-  {
-    company: "Sanskar Technolab Pvt. Ltd.",
-    role: "Python Full Stack Developer",
-    period: "Aug 2024 – Present",
-    location: "Ahmedabad",
-    points: [
-      "Own projects end to end: requirements, backend design, frontend, deployment and support.",
-      "Build custom ERPNext modules: DocTypes, workflows, approval hierarchies and automation.",
-      "Integrate IndiaMART, Meta Business, Shopify, Runo, India Post, Delhivery, Blue Dart, Shiprocket, payment gateways and WhatsApp.",
-      "Migrate legacy data into ERPNext with mapping, validation and reconciliation.",
-      "Design Jinja print formats and email templates, and ship through Git-based deployments on Linux.",
-    ],
-  },
-];
+export const about = {
+  paragraphs: [
+    "I'm a developer in Ahmedabad. For over two years I've built software for manufacturers, healthcare companies, online stores and community organisations: lead systems, shipping tools, payment flows, dashboards and websites.",
+    "Now I help businesses use AI and automation in a practical way. No hype and no jargon: we find the repetitive work, automate it properly, and make sure it keeps working when nobody is watching.",
+  ],
+  promises: [
+    { icon: "chat", title: "You talk to the builder", text: "No sales team or middlemen. You deal with me directly." },
+    { icon: "check", title: "Fixed price, agreed upfront", text: "You know the cost and timeline before work starts." },
+    { icon: "lock", title: "You own everything", text: "Your data, accounts and code stay yours." },
+  ],
+  tools: ["Python", "Django", "React", "AI models", "WhatsApp API", "Shopify", "ERPNext", "Google Sheets", "Payment gateways"],
+};
 
-export const skills = [
-  { title: "Backend", items: ["Python", "Frappe", "ERPNext", "Django", "Node.js", "REST APIs", "Jinja"] },
-  { title: "Frontend", items: ["React.js", "Astro.js", "Vue.js", "TypeScript", "JavaScript", "Tailwind CSS", "Bootstrap"] },
+export const faqs = [
   {
-    title: "ERPNext modules",
-    items: ["CRM", "Sales", "Purchase", "Stock", "Accounting", "Manufacturing", "Logistics", "HR", "Marketing"],
+    q: "How much does it cost?",
+    a: "It depends on what you need, so every project gets a fixed quote after a free call. Small automations are a one-time setup fee. Bigger systems can be paid in milestones. Optional monthly support keeps everything running.",
   },
   {
-    title: "Integrations",
-    items: ["IndiaMART", "Meta Business", "Runo", "Smart Flo", "WhatsApp", "Shopify", "CCAvenue", "India Post", "Delhivery", "Blue Dart", "Shiprocket"],
+    q: "I'm not technical. Is that a problem?",
+    a: "Not at all. You tell me how your business works in your own words. I handle the technical side and train your team on the simple screens they'll use.",
   },
-  { title: "Databases", items: ["MariaDB", "MySQL", "PostgreSQL", "SQLite"] },
-  { title: "DevOps & tools", items: ["Git", "GitHub", "Linux", "Contabo", "Cloudflare", "Vercel", "Netlify", "AWS", "Postman"] },
+  {
+    q: "How long does it take?",
+    a: "Most automations go live in 1–3 weeks. Larger web apps take longer, and you'll get a timeline in the quote.",
+  },
+  {
+    q: "Will the AI say wrong things to my customers?",
+    a: "The assistant only answers from information you approve, such as your prices, timings and policies. When it isn't sure, it passes the chat to a person instead of guessing.",
+  },
+  {
+    q: "What happens if something stops working?",
+    a: "Everything I build logs errors and alerts me when something fails. With a support plan, I fix issues quickly and keep things updated.",
+  },
+  {
+    q: "Is my customer data safe?",
+    a: "Your data stays in accounts you own. I only use the access the work needs, and you can remove it any time.",
+  },
+  {
+    q: "Do you only work with businesses in Ahmedabad?",
+    a: "No. I'm based in Ahmedabad and happy to meet locally, but I work with businesses anywhere over call and WhatsApp.",
+  },
 ];
-
-export const education = [
-  { degree: "Master of Computer Applications", school: "Dr. Babasaheb Ambedkar Open University", year: "2024 – 2026", note: "" },
-  { degree: "Bachelor of Computer Applications", school: "Chimanbhai Patel Institute", year: "2024", note: "CGPA 8.36" },
-];
-
-export const achievements = ["Freelance and client projects delivered independently"];

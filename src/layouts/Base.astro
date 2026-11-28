@@ -8,8 +8,8 @@ interface Props {
 }
 
 const {
-  title = `${profile.name} · ${profile.role}`,
-  description = `${profile.name} is a ${profile.role} in ${profile.location}, building web apps end to end with Python, Frappe, Django, React.js and Astro.js, plus ERPNext customisation and integrations.`,
+  title = `${profile.name} · ${profile.role} in ${profile.location.split(",")[0]}`,
+  description = `AI WhatsApp assistants, booking and reminder automation, lead capture, social media content and custom web apps for growing businesses. Based in ${profile.location.split(",")[0]}, working across India. Free consultation.`,
 } = Astro.props;
 
 const base = profile.siteUrl.replace(/\/$/, "");

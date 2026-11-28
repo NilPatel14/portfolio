@@ -1,12 +1,12 @@
-# Nil Patel: Portfolio
+# Nil Patel: AI Automation & Web Apps
 
-Personal portfolio site built with [Astro](https://astro.build). It builds to plain static HTML, CSS and a little JavaScript, so it can be hosted anywhere for free.
+Services website built with [Astro](https://astro.build). It builds to plain static HTML, CSS and a little JavaScript, so it can be hosted anywhere for free.
 
 ## Edit the content
 
 Almost everything on the page comes from one file:
 
-- `src/data/profile.ts`: name, links, intro, projects, experience, skills, education.
+- `src/data/profile.ts`: name, links, headline, problems, services, process steps, industries, results, about, FAQ and contact form topics.
 
 Other files you may want to change:
 
@@ -18,6 +18,9 @@ Before publishing, check these values in `profile.ts`:
 - `formAccessKey`: turns on the contact form (see below).
 - `siteUrl`: set it to your live address (for example `https://nilpatel.dev`) so shared links show the preview image.
 - `phone`: empty on purpose so it stays off the public web. Fill it in to show it in Contact.
+- `whatsapp`: your WhatsApp number with country code, digits only (for example `919876543210`).
+  When set, a "Chat on WhatsApp" button appears in the hero and Contact, plus a floating
+  WhatsApp button in the corner. `whatsappMessage` is the text the chat opens with.
 
 ## Contact form
 
@@ -79,7 +82,11 @@ then Custom domains. Then update `siteUrl` in `src/data/profile.ts` and `site` i
 
 ## What's on the page
 
-- Hero with an animated diagram of the full stack (frontend, backend, databases, ERP and integrations). On phones it switches to a stacked version so it stays readable.
-- About, three featured case studies (Logistics Hub, lead and calling integrations, Shopify), more projects with filters, experience, education, skills, and a contact form.
+- Hero with the offer, a free-consultation button and an animated diagram of what gets connected (where customers reach you, what the AI handles, which tools it updates). On phones it switches to a stacked version.
+- Sound familiar?: four everyday problems the services solve.
+- Services: six services, each with what's included and who it's good for, plus the industries served.
+- How it works: the four steps from a free call to launch and support.
+- Results: three case studies with the business outcome, and more projects.
+- About, FAQ, and a contact form that takes email or phone.
 - Light and dark themes. It follows the system setting, and the toggle remembers the visitor's choice.
 - Respects "reduce motion" settings, has keyboard focus styles and a skip link, and has no horizontal scrolling from 390 px wide up.
