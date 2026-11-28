@@ -406,7 +406,7 @@ const year = new Date().getFullYear();
   <footer class="footer">
     <div class="container footer-inner">
       <p>© {year} {profile.name} · {profile.role} · {city}</p>
-      <a href="#top">Back to top ↑</a>
+      <p class="footer-links"><a href="/resume">Resume</a><a href="#top">Back to top ↑</a></p>
     </div>
   </footer>
 
@@ -1895,6 +1895,10 @@ const year = new Date().getFullYear();
   }
   .footer a {
     text-decoration: none;
+  }
+  .footer-links {
+    display: flex;
+    gap: 24px;
   }
   .footer a:hover {
     color: var(--ink);

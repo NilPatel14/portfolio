@@ -1,5 +1,13 @@
 ---
-import { stack, groups, hub } from "../data/profile";
+import * as services from "../data/profile";
+
+interface Props {
+  stack?: readonly { name: string; group: string }[];
+  groups?: Record<string, string>;
+  hub?: { title: string; subtitle: string; tagline: string };
+}
+// Defaults to the services diagram; the resume page passes its tech stack.
+const { stack = services.stack, groups = services.groups, hub = services.hub } = Astro.props;
 
 const W = 600;
 const H = 540;
@@ -157,6 +165,18 @@ const grouped = Object.entries(groups).map(([key, label]) => ({
     --c: var(--backend);
   }
   .tools {
+    --c: var(--erp);
+  }
+  .frontend {
+    --c: var(--frontend);
+  }
+  .backend {
+    --c: var(--backend);
+  }
+  .data {
+    --c: var(--data);
+  }
+  .erp {
     --c: var(--erp);
   }
   .link {

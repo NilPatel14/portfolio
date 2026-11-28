@@ -5,11 +5,14 @@ import { profile } from "../data/profile";
 interface Props {
   title?: string;
   description?: string;
+  // Keep the page out of search results (the resume is shared by link only).
+  noindex?: boolean;
 }
 
 const {
   title = `${profile.name} · ${profile.role} in ${profile.location.split(",")[0]}`,
   description = `AI WhatsApp assistants, booking and reminder automation, lead capture, social media content and custom web apps for growing businesses. Based in ${profile.location.split(",")[0]}, working across India. Free consultation.`,
+  noindex = false,
 } = Astro.props;
 
 const base = profile.siteUrl.replace(/\/$/, "");
@@ -25,6 +28,7 @@ const canonical = base ? `${base}${Astro.url.pathname}` : undefined;
     <title>{title}</title>
     <meta name="description" content={description} />
     <meta name="author" content={profile.name} />
+    {noindex && <meta name="robots" content="noindex" />}
     {canonical && <link rel="canonical" href={canonical} />}
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="theme-color" content="#0b1222" media="(prefers-color-scheme: dark)" />
